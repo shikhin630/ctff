@@ -1,0 +1,5 @@
+{
+  "name": "Nebula CTF Platform",
+  "description": "A high-performance, space-themed Capture The Flag platform featuring advanced challenge tracking, live scoreboard visualizations, and secure team management.",
+  "requestFramePermissions": []
+}
